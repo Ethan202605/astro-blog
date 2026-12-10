@@ -36,3 +36,7 @@ content:
     label: 首页欢迎语设置
     path: src/pages/index.astro
     type: file
+  - name: header_nav
+    label: 顶部菜单设置
+    path: src/components/Header.astro
+    type: file
