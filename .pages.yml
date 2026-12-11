@@ -40,3 +40,11 @@ content:
     label: 顶部菜单设置
     path: src/components/Header.astro
     type: file
+  - name: share_links
+    label: 文章分享按钮设置
+    path: src/components/ShareLinks.astro
+    type: file
+  - name: social_icons
+    label: 社交图标库
+    path: src/assets/socialIcons.ts
+    type: file
